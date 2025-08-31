@@ -1,0 +1,3 @@
+sensor_id,location,temperature,humidity,co2,pm25,timestamp
+S1,SHELF_A1,6.5,70,420,12,2025-08-30 09:59:00
+S2,SHELF_B2,30.1,40,800,35,2025-08-30 09:58:30

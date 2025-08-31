@@ -1,0 +1,12 @@
+record_ID,product_name,category,warehouse,stock_level,units_sold,date
+1001,Milk,Dairy,Warehouse_A,200,30,2025-08-01
+1002,Bread,Bakery,Warehouse_A,150,45,2025-08-01
+1003,Eggs,Poultry,Warehouse_B,500,120,2025-08-01
+1004,Soap,Personal Care,Warehouse_B,300,50,2025-08-01
+1005,Rice,Grains,Warehouse_C,1000,200,2025-08-01
+1006,Shampoo,Personal Care,Warehouse_A,100,20,2025-08-02
+1007,Flour,Grains,Warehouse_B,400,80,2025-08-02
+1008,Cheese,Dairy,Warehouse_C,250,60,2025-08-02
+1009,Toothpaste,Personal Care,Warehouse_A,180,40,2025-08-02
+1010,Sugar,Grains,Warehouse_B,600,150,2025-08-02
+

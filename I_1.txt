@@ -1,0 +1,4 @@
+import pandas as pd
+df = pd.read_csv("/mnt/data/09e75b7a-aca2-4957-b0d1-81ab75a91783.csv")
+print(df.columns)
+print(df.head())

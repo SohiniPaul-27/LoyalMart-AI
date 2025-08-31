@@ -1,0 +1,4 @@
+source,destination,weight
+SHELF_A1,SHELF_A2,1
+SHELF_A2,SHELF_B2,2
+
